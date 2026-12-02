@@ -14,6 +14,13 @@ A web-based Student Profile Management System built using **Java Servlets**, **J
 * **Update:** Edit existing student details (`editProfile.jsp`) with pre-populated fields.
 * **Delete:** Remove student records from the database with confirmation.
 
+## Technologies Used
+* **IDE:** NetBeans IDE 8.2
+* **JDK:** Java SE 8 (JDK 1.8)
+* **Application Server:** GlassFish Server 4.1.1
+* **Database:** Apache Derby (Java DB)
+* **Frontend:** HTML5, CSS3, JSP (JSTL / EL)
+
 ## Project Architecture (MVC)
 ```text
 CSC584_IndividualAssignment_2/
@@ -32,3 +39,4 @@ CSC584_IndividualAssignment_2/
 │   └── style.css                    # Custom stylesheet
 ├── database.sql                     # SQL script to create the Profile table
 └── README.md                        # Project documentation
+
